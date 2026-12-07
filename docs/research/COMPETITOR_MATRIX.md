@@ -80,3 +80,17 @@ An individual unreviewed Informational Internet-Draft (2026-11-16) already propo
 | Science-Gym | Autonomous experiment/data collection/equation discovery in seven simulations | Fixed action space; no new observable/action discovery; equation-only outputs; sparse/noisy reward baseline failures | Useful benchmark stress dimensions; GPL-3.0-only |
 | SINDy / Ensemble-SINDy / Dysts | Sparse dynamical equation identification, ensemble uncertainty, active learning, chaotic-system benchmarks | Candidate library bias, noise, partial observability, structural identifiability and model class | Required specialist baselines for dynamical-system reconstruction |
 | PCS | Proof-carrying scientific artifacts, epistemic assurance, claim composition/invalidation | Does not itself establish causal identification or empirical adequacy | Reuse assurance boundary; do not recreate it |
+
+
+## Partial observability and model-class comparators
+
+| Area | Established prior art | OMNIS research consequence |
+|---|---|---|
+| Partially observed dynamics | Sparse interpretable equation discovery from partial observations; structural identifiability mappings for output-equivalent models | Must model equivalence classes and avoid false unique reconstructions |
+| Practical identifiability | Statistical/experimental methods for parameter trade-offs and finite/noisy data | Report uncertainty and experimental limits separately from structural identifiability |
+| Hybrid systems | Systematic identification of continuous dynamics plus discrete switching patterns | No novelty for combining mode discovery and continuous parameter fitting alone |
+| PDEs / spatial fields | PDE-FIND and weak/integral/sparse/noisy extensions | Require PDE-specific specialist baselines and measurement-operator controls |
+| Networked systems | Topology-aware and multi-system identification in current surveys | Compare with network reconstruction methods; no generic network-recovery novelty claim |
+| Agent-based models | Not fully audited in this pass | Explicitly unresolved; investigate ABM calibration/inverse problems next |
+
+Reference set and limitations are documented in PARTIAL_OBSERVABILITY_AND_IDENTIFIABILITY_REVIEW.md.

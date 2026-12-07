@@ -44,3 +44,11 @@ Date: 2026-12-07
 Decision: Investigate model discovery/reconstruction, executable simulation/intervention, and cross-tool preservation of scientific model semantics while reusing existing assurance systems.
 Rationale: PCS explicitly does not itself establish causal identification, continuum accuracy, empirical adequacy or scientific truth; model discovery/reconstruction may be a distinct capability, but Science-Gym, BMD, Causal-Nest and digital-twin systems are strong comparators.
 Status: Provisional; subject to falsification.
+
+
+## D-014 — Never force a unique reconstruction when the observations do not identify one
+
+Date: 2026-12-07
+Decision: All OMNIS reconstruction research and benchmarks must distinguish structural identifiability, practical identifiability, predictive adequacy, and observational equivalence. An explicitly ambiguous or set-valued result is valid and may be superior to a false point reconstruction.
+Rationale: Mature identifiability literature and partial-observation studies show multiple internal model configurations may produce indistinguishable outputs.
+Status: Accepted research constraint.

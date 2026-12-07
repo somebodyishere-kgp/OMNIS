@@ -78,3 +78,12 @@ BMD's public implementation reveals broader coverage than the initial paper-only
 Science-Gym's paper explicitly identifies limitations around discovering new observables/actions, fixed action spaces, equation-only outputs, and poor baseline behavior under noisy/sparse rewards. These provide useful stress-test dimensions. Its package metadata declares GPL-3.0-only; no code reuse should occur without a separate license compatibility decision.
 
 SINDy/Ensemble-SINDy and Dysts establish a further mature baseline for sparse dynamical-system identification, including chaotic systems, low-data/high-noise robustness and active learning. OMNIS cannot claim generic data-driven dynamical model identification as novel.
+
+
+## Partial-observation and identifiability review (2026-12-07)
+
+The literature already covers partial-observation equation discovery, structural identifiability mappings, practical identifiability, hybrid continuous/discrete identification, PDE discovery, topology-aware/multi-system identification and sparse/noisy data methods. These are not OMNIS novelty claims. The 2026 system-identification survey is especially broad and should be treated as a required map of the field.
+
+The most important methodological constraint is to avoid false uniqueness: partially observed systems may admit multiple internal models with identical observable outputs. Structural identifiability (ideal uniqueness), practical identifiability (finite/noisy precision) and predictive adequacy must be evaluated separately. A credible reconstruction benchmark must reward calibrated ambiguity/abstention rather than force one model answer.
+
+A provisional OMNIS question is whether a common reconstruction workflow can expose identifiability and observational equivalence, select feasible discriminating experiments, and preserve semantics across heterogeneous model classes while delegating assurance to existing tools. This remains unproven and overlaps active learning, optimal experiment design, model discrimination and identifiability theory.

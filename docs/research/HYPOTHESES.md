@@ -33,3 +33,12 @@ No positive novelty conclusion follows from these revisions. OMNIS may ultimatel
 ## Model-discovery prior-art revision (2026-12-07)
 
 BMD's implementation covers more benchmark families than initially recorded, including chemical, neural, force-law and trajectory tasks. SINDy/Ensemble-SINDy add strong dynamical-system baselines. H-007/H-008 therefore need to be tested against a broader model-class matrix, not just Science-Gym and equation discovery. Candidate model classes include state-space, causal structural models, hybrid discrete/continuous systems, latent-state models, networks and PDEs. No claim that these are uncovered by the field is made.
+
+
+## Identifiability and ambiguity refinement (2026-12-07)
+
+H-007/H-008 are refined as follows; they remain OPEN:
+- The workflow must represent sets/equivalence classes of observationally compatible models, not force a unique answer where structure is unidentifiable.
+- Structural identifiability, practical identifiability, and predictive adequacy are separate evaluation targets.
+- Candidate value lies in a cross-model-class protocol for ambiguity reporting and experiment selection, not a universal equation-discovery claim.
+- Agent-based inverse modeling and calibration remain under-reviewed and are not assumed to be a gap.
