@@ -36,3 +36,16 @@
 - **W3C PROV:** formal provenance model, ontology, constraints, formal semantics, and interchange documents already exist. OMNIS should investigate whether to extend/map to PROV rather than create a competing provenance vocabulary.
 
 This is a targeted repository-level inspection, not a full code audit or legal opinion.
+
+
+## Additional semantic and lineage comparators (2026-12-07)
+
+| Comparator | What it already provides | What it does not establish by itself | OMNIS implication |
+|---|---|---|---|
+| Epistemic logic / dynamic epistemic logic | Formal knowledge/belief operators, possible-world semantics, information updates and belief revision traditions | Empirical measurement provenance, numerical uncertainty propagation, executable scientific workflows | Must compare any claim-state model to established logics; avoid reinventing belief revision |
+| Workflow Run RO-Crate | Packaging workflow plans/runs, inputs, outputs, code and execution context; implementation in multiple workflow systems; alignment to PROV | A complete formal theory of scientific claim truth, causal validity or uncertainty | Prefer compatibility/mapping; test where package semantics stop |
+| OpenLineage | Run/job/dataset events, extensible facets, explicit lineage edges, field-level lineage | A full scientific epistemology or causal model semantics | Use as a lineage adapter/baseline rather than duplicate generic lineage |
+| Bayesian Model Discovery (2026 preprint) | LLM-proposed model families, Bayesian evidence and parameter posteriors, model averaging, residual-guided proposal, joint EIG experiment selection | General provenance/claim lifecycle across heterogeneous scientific tools; guarantees beyond its benchmark setup | Strong comparator for scientific discovery; generic closed-loop discovery is not novel |
+| MLflow2PROV (2025) | End-to-end PROV-compliant ML pipeline traces with artifacts and Git activities | General scientific claim/causal/epistemic semantics | Include in workflow provenance implementation audit |
+
+Evidence level varies: the BMD paper was reviewed as full arXiv HTML; OpenLineage official specifications were reviewed; RO-Crate and MLflow2PROV were reviewed from article/index records. Source-level audit remains outstanding.
