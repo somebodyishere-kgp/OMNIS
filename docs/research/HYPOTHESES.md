@@ -28,3 +28,8 @@ The broad H-001 formulation is heavily overlapped by PCS ESCA/EOL and is not a d
 | H-008 | A cross-tool scientific model representation can preserve model semantics, identifiability assumptions, uncertainty type and experimental context across at least two heterogeneous discovery/simulation workflows. | OPEN | Falsified if existing model formats/adapters preserve these semantics equally well, or if the common representation requires lossy domain-specific rewrites. |
 
 No positive novelty conclusion follows from these revisions. OMNIS may ultimately become an interoperability/benchmark research programme, or the evidence may justify stopping it rather than building a redundant platform.
+
+
+## Model-discovery prior-art revision (2026-12-07)
+
+BMD's implementation covers more benchmark families than initially recorded, including chemical, neural, force-law and trajectory tasks. SINDy/Ensemble-SINDy add strong dynamical-system baselines. H-007/H-008 therefore need to be tested against a broader model-class matrix, not just Science-Gym and equation discovery. Candidate model classes include state-space, causal structural models, hybrid discrete/continuous systems, latent-state models, networks and PDEs. No claim that these are uncovered by the field is made.

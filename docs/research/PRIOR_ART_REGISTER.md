@@ -69,3 +69,12 @@ This directly overlaps the original OMNIS proposition of a universal epistemic/a
 Audit evidence: repository README, research guide, Lean kernel status, ESCA specification, EOL specification, assurance-lattice specification, selected Python implementations, and claim-invalidation research at pinned Git commit bc78660b5fac857fce3873eb6cda0445d1903da1. This was not an independent checkout/build/test audit.
 
 A separate 2026-11-16 individual IETF Internet-Draft, draft-watts-scientific-data-record-00, proposes a claim/source digest/evidence tier/falsifier/typed-check/provenance/append-only record. It is explicitly unreviewed and Informational, and excludes truth certification and statistical/experimental methods. Treat as work in progress only.
+
+
+## Model discovery comparator update (2026-12-07)
+
+BMD's public implementation reveals broader coverage than the initial paper-only reconnaissance: SynthCount, ChemBench, BoxingGym, NeuronBench, NewtonBench adapter and ForceBench. It implements LLM-proposed candidate families, SMC fitting, Bayesian model evidence, a capped candidate pool, model averaging and joint EIG experiment design. Therefore the generic discovery loop is strongly occupied. Candidate-pool truncation, grammar/prior assumptions, structure-class limits and benchmark-specific validity are concrete audit targets, not novelty assertions.
+
+Science-Gym's paper explicitly identifies limitations around discovering new observables/actions, fixed action spaces, equation-only outputs, and poor baseline behavior under noisy/sparse rewards. These provide useful stress-test dimensions. Its package metadata declares GPL-3.0-only; no code reuse should occur without a separate license compatibility decision.
+
+SINDy/Ensemble-SINDy and Dysts establish a further mature baseline for sparse dynamical-system identification, including chaotic systems, low-data/high-noise robustness and active learning. OMNIS cannot claim generic data-driven dynamical model identification as novel.

@@ -70,3 +70,13 @@ PCS source audit is E2: architecture/docs and selected Python files inspected at
 ## IETF Scientific Data Record draft
 
 An individual unreviewed Informational Internet-Draft (2026-11-16) already proposes claim/source digest/evidence tier/falsifier/typed checks/PROV provenance/append-only history. It is a work-in-progress proposal, not an RFC. Its scope explicitly excludes truth certification and statistical/experimental methods. It further reduces novelty of a generic claim-record format.
+
+
+## Model-discovery systems and methods
+
+| Comparator | Existing capabilities | Known scope/limits to test | OMNIS implication |
+|---|---|---|---|
+| Bayesian Model Discovery (BMD, 2026) | LLM candidate families, SMC, Bayesian evidence, max-12 model pool, BMA, joint EIG; six benchmark adapters/families | Candidate grammar/pool truncation, benchmark coverage, model class and identifiability assumptions | Generic discovery loop is not novel; investigate broader model structures and semantic handoff |
+| Science-Gym | Autonomous experiment/data collection/equation discovery in seven simulations | Fixed action space; no new observable/action discovery; equation-only outputs; sparse/noisy reward baseline failures | Useful benchmark stress dimensions; GPL-3.0-only |
+| SINDy / Ensemble-SINDy / Dysts | Sparse dynamical equation identification, ensemble uncertainty, active learning, chaotic-system benchmarks | Candidate library bias, noise, partial observability, structural identifiability and model class | Required specialist baselines for dynamical-system reconstruction |
+| PCS | Proof-carrying scientific artifacts, epistemic assurance, claim composition/invalidation | Does not itself establish causal identification or empirical adequacy | Reuse assurance boundary; do not recreate it |
