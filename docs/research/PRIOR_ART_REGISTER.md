@@ -87,3 +87,10 @@ The literature already covers partial-observation equation discovery, structural
 The most important methodological constraint is to avoid false uniqueness: partially observed systems may admit multiple internal models with identical observable outputs. Structural identifiability (ideal uniqueness), practical identifiability (finite/noisy precision) and predictive adequacy must be evaluated separately. A credible reconstruction benchmark must reward calibrated ambiguity/abstention rather than force one model answer.
 
 A provisional OMNIS question is whether a common reconstruction workflow can expose identifiability and observational equivalence, select feasible discriminating experiments, and preserve semantics across heterogeneous model classes while delegating assurance to existing tools. This remains unproven and overlaps active learning, optimal experiment design, model discrimination and identifiability theory.
+
+
+## Agent-based inverse modelling (2026-12-07)
+
+ABM calibration is mature: ABC/ABC-SMC, simulation-based inference and amortized BayesFlow workflows already estimate parameter posteriors and diagnose recoverability. Latent-state estimation has direct DA-versus-LBI comparisons. Nonparametric interaction-law inference from trajectories dates at least to Lu et al. (2019), and Lang et al. (2026) address joint inference of network topology and interaction kernels with identifiability results. Recent work also directly studies the calibration penalty introduced by heterogeneous agents.
+
+Therefore OMNIS must not claim novelty for ABM parameter calibration, Bayesian uncertainty quantification, latent-state inference, interaction-law learning, or joint topology/kernel estimation in general. The narrower question is whether competing *structural* explanations under partial/aggregate observation can be represented as calibrated compatible model sets, and whether feasible additional observations/interventions can discriminate them better than specialist model-comparison and optimal-design pipelines. This is an open research question only, not an established gap.

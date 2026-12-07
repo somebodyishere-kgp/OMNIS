@@ -52,3 +52,19 @@ Date: 2026-12-07
 Decision: All OMNIS reconstruction research and benchmarks must distinguish structural identifiability, practical identifiability, predictive adequacy, and observational equivalence. An explicitly ambiguous or set-valued result is valid and may be superior to a false point reconstruction.
 Rationale: Mature identifiability literature and partial-observation studies show multiple internal model configurations may produce indistinguishable outputs.
 Status: Accepted research constraint.
+
+
+## D-015 — Separate parameter calibration, latent-state inference, and structural reconstruction
+
+Date: 2026-12-07
+Decision: OMNIS experiments must report parameter calibration, latent-state recovery, and structural model inference as separate tasks. A fixed-model parameter posterior is not evidence that the model structure has been identified.
+Rationale: Current ABM literature provides direct methods for each of parameter calibration and latent-state estimation, and direct prior art for interaction-law and network reconstruction. Conflating these tasks would overstate what a successful calibration demonstrates.
+Status: Accepted research constraint.
+
+
+## D-016 — Do not build an ABM simulator or generic calibration engine as the OMNIS contribution
+
+Date: 2026-12-07
+Decision: Reuse established simulators and inference libraries in the research programme. Any future OMNIS contribution must first demonstrate a measurable capability beyond a composed specialist pipeline, currently focused on calibrated structural ambiguity and discriminating observations/interventions.
+Rationale: Mesa, Agents.jl, ABC/pyABC, BayesFlow, data-assimilation/LBI methods, interaction-kernel estimators and joint network/kernel inference are established comparators.
+Status: Accepted research constraint.

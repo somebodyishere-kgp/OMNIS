@@ -56,3 +56,17 @@
 - [ ] Public benchmark suite.
 - [ ] Stable API and documentation.
 - [ ] Independent replication invitation.
+
+
+## Agent-based inverse-modelling investigation (2026-12-07)
+
+Active research question: Can a reconstruction workflow distinguish parameter uncertainty from latent-state and structural uncertainty in partially observed agent systems, represent observationally compatible rule families without false uniqueness, and select feasible observations/interventions that reduce structural ambiguity?
+
+Do not implement a new ABM simulator or generic calibration engine. First:
+1. Reproduce a BayesFlow parameter-recoverability case.
+2. Audit and test Lang et al. ALS/ORALS and Lu et al. interaction-kernel estimators.
+3. Compare EnKF/data assimilation and LBI on a latent-state task.
+4. Construct a controlled structural-ambiguity benchmark.
+5. Compare against model-selection, model-discrimination and optimal-design baselines.
+
+The new question is provisional and may be rejected if specialist composition achieves equivalent performance at lower cost.

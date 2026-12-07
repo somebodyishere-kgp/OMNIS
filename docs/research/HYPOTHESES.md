@@ -42,3 +42,17 @@ H-007/H-008 are refined as follows; they remain OPEN:
 - Structural identifiability, practical identifiability, and predictive adequacy are separate evaluation targets.
 - Candidate value lies in a cross-model-class protocol for ambiguity reporting and experiment selection, not a universal equation-discovery claim.
 - Agent-based inverse modeling and calibration remain under-reviewed and are not assumed to be a gap.
+
+
+## Agent-based inverse-modelling review (2026-12-07)
+
+H-007/H-008 remain OPEN; this review does not establish a novel capability. The ABM literature already includes ABC and amortized Bayesian parameter inference, parameter recoverability/SBC, latent-state data assimilation and likelihood-based inference, nonparametric interaction-law inference, and joint network/interaction-kernel reconstruction.
+
+The active uncertainty is now more specific: whether a workflow can discriminate among *different agent-system structures* under partial/aggregate observations, expose structural ambiguity, and select feasible observations/interventions that reduce that ambiguity, while outperforming a composed specialist pipeline.
+
+| ID | Additional hypothesis | Status | Required test / falsifier |
+|---|---|---|---|
+| H-009 | Under partial or aggregate observations, a reconstruction workflow can identify when distinct ABM rule families or design structures remain observationally compatible, and can return calibrated model sets rather than a falsely unique best-fit structure. | OPEN | Falsified if specialist model-comparison/SBI pipelines provide equivalent model-set coverage and false-unique rates, or if calibration fails under model misspecification and changed observation operators. |
+| H-010 | Given observationally compatible ABM structures, selecting feasible additional observations or interventions can reduce structural ambiguity more efficiently than standard model-discrimination and optimal-design baselines. | OPEN | Falsified if gains vanish against strong specialist baselines, depend on privileged ground-truth access, or are offset by compute/experimental cost and feasibility constraints. |
+
+H-009 concerns *structural* uncertainty, not parameter uncertainty within a fixed simulator. H-010 concerns experiment selection for distinguishing structures, not generic active learning. Both are provisional and likely overlap existing model-discrimination and optimal-design research; the next review must audit those fields directly.

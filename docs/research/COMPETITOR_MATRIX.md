@@ -94,3 +94,20 @@ An individual unreviewed Informational Internet-Draft (2026-11-16) already propo
 | Agent-based models | Not fully audited in this pass | Explicitly unresolved; investigate ABM calibration/inverse problems next |
 
 Reference set and limitations are documented in PARTIAL_OBSERVABILITY_AND_IDENTIFIABILITY_REVIEW.md.
+
+
+## Agent-based inverse modelling comparators (2026-12-07)
+
+| Comparator | Target | Evidence reviewed | OMNIS boundary |
+|---|---|---|---|
+| De Visscher et al. 2024 ABC review; pyABC; Agents.jl | Fixed-structure parameter calibration | Review and current pyABC documentation | Calibration and likelihood-free inference are established |
+| Renzini 2026 / BayesFlow | Amortized joint parameter posterior, recoverability, SBC | Full-text JASSS article; two illustrative ABMs | Strong baseline; conditions on a fixed model design |
+| Kolic et al. 2026 | Latent state inference via DA vs LBI | PNAS Nexus abstract/full indexed content and release metadata | Microstate and aggregate performance must be reported separately |
+| Olukan et al. 2026 | Heterogeneity and parameter identification | JASSS article metadata and abstract | Heterogeneity is a stressor, not an automatic improvement |
+| Lu et al. 2019 | Nonparametric interaction kernels from trajectories | PNAS article abstract/full indexed content | No generic novelty in interaction-law learning |
+| Lang et al. 2026 | Joint weighted network and interaction-kernel inference | Paper metadata/abstract; mathematical claims as reported by authors | Direct baseline for topology-plus-rule inference |
+| Mesa / Agents.jl / NetLogo | Agent-based simulation | Project documentation | Reuse simulators; do not build a replacement simulator |
+
+### Research boundary
+
+Parameter calibration, latent-state estimation, interaction-law learning and network reconstruction are already represented by strong methods. The remaining hypothesis under examination is *structural model-set discrimination under partial observation plus selection of feasible observations/interventions to resolve ambiguity*. This still overlaps model selection, Bayesian model comparison, optimal experimental design and active learning. No novelty claim is warranted until direct comparison with those fields is complete.
