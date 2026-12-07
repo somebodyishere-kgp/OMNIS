@@ -29,3 +29,18 @@ Date: 2026-12-07
 Decision: OMNIS must evaluate mapping to existing lineage standards before proposing new lineage primitives.
 Rationale: OpenLineage provides run/job/dataset event and facet semantics; Workflow Run RO-Crate packages execution context and is implemented in multiple workflow systems.
 Status: Accepted for research phase.
+
+
+## D-012 — Do not duplicate the PCS epistemic kernel
+
+Date: 2026-12-07
+Decision: OMNIS will not independently implement a generic claim/evidence/assurance lattice, falsifier-carrying claim system, evidence-class non-promotion, claim invalidation or proof-carrying scientific package format without first demonstrating a capability gap that existing PCS and standards cannot satisfy.
+Rationale: PCS ESCA/EOL and related research already cover these primitives with formal and executable artifacts. Reimplementation would be duplication, not a contribution.
+Status: Accepted research constraint.
+
+## D-013 — Narrow the active novelty search toward scientific model construction and interoperability
+
+Date: 2026-12-07
+Decision: Investigate model discovery/reconstruction, executable simulation/intervention, and cross-tool preservation of scientific model semantics while reusing existing assurance systems.
+Rationale: PCS explicitly does not itself establish causal identification, continuum accuracy, empirical adequacy or scientific truth; model discovery/reconstruction may be a distinct capability, but Science-Gym, BMD, Causal-Nest and digital-twin systems are strong comparators.
+Status: Provisional; subject to falsification.

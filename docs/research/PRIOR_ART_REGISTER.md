@@ -54,3 +54,18 @@ The hypothesis that OMNIS can contribute a common semantic layer remains unprove
 - **Dynamic epistemic logic** formally studies information-changing actions and model updates, with connections to belief revision and nonmonotonic reasoning. This is relevant prior art for changing epistemic states; scientific artifact semantics remain a separate integration question. https://plato.stanford.edu/entries/dynamic-epistemic/.
 - **OpenLineage** already standardizes run/job/dataset lineage events and extensible facets. Its lineage facet can encode explicit source-to-target edges and field-level lineage. OMNIS must treat it as an existing interoperability substrate, not design a parallel generic job-lineage protocol. https://openlineage.io/docs/spec/facets/; https://openlineage.io/docs/spec/facets/job-facets/lineage/.
 - **Correction:** Leo et al. (2024), Workflow Run RO-Crate, canonical DOI is 10.1371/journal.pone.0309210 (PLOS ONE 19(9): e0309210). The earlier draft contained an invalid placeholder DOI; corrected in the source register.
+
+
+## Critical comparator finding: Proof-Carrying Science (2026-12-07)
+
+A direct source-level documentation and selected implementation audit of Proof-Carrying Science (PCS) materially changes the novelty assessment. PCS already has:
+- proof-carrying scientific workflow packages with exact artifacts, assumptions, independently replayable evidence and explicit trust boundaries;
+- ESCA v1: a typed assurance lattice spanning integrity, computational, formal, continuum, empirical and causal strata; non-promotion, compositional meet, residual obligations and artifact-driven invalidation;
+- EOL v1: falsifier-carrying claims, exact evidence-class matching, receiver-recomputed statuses, support/refutation/open/unsound states and dependency reopening;
+- additional work on claim invalidation, epistemic composition, scientific history, and rival-model dialectic/discriminating experiments.
+
+This directly overlaps the original OMNIS proposition of a universal epistemic/assurance kernel. That broad proposition is no longer a defensible novelty claim and should not be implemented independently. PCS itself explicitly states that these research layers do not establish causal identification, continuum accuracy, empirical adequacy or scientific truth. Potential differentiation must therefore be in scientific model construction/reconstruction, model discovery, executable intervention/simulation, or cross-tool interoperability that preserves scientific model semantics while reusing existing assurance systems. These possibilities remain unverified.
+
+Audit evidence: repository README, research guide, Lean kernel status, ESCA specification, EOL specification, assurance-lattice specification, selected Python implementations, and claim-invalidation research at pinned Git commit bc78660b5fac857fce3873eb6cda0445d1903da1. This was not an independent checkout/build/test audit.
+
+A separate 2026-11-16 individual IETF Internet-Draft, draft-watts-scientific-data-record-00, proposes a claim/source digest/evidence tier/falsifier/typed-check/provenance/append-only record. It is explicitly unreviewed and Informational, and excludes truth certification and statistical/experimental methods. Treat as work in progress only.

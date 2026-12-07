@@ -49,3 +49,24 @@ This is a targeted repository-level inspection, not a full code audit or legal o
 | MLflow2PROV (2025) | End-to-end PROV-compliant ML pipeline traces with artifacts and Git activities | General scientific claim/causal/epistemic semantics | Include in workflow provenance implementation audit |
 
 Evidence level varies: the BMD paper was reviewed as full arXiv HTML; OpenLineage official specifications were reviewed; RO-Crate and MLflow2PROV were reviewed from article/index records. Source-level audit remains outstanding.
+
+
+## Critical comparator: Proof-Carrying Science (PCS)
+
+PCS is now the closest direct comparator for OMNIS's initial formal semantic kernel. Its ESCA v1 provides typed epistemic strata, anti-promotion, compositional assurance, residual obligations and invalidation. Its EOL v1 adds mandatory falsifiers, exact evidence-class matching, defeasible support/refutation and dependency reopening. Additional PCS work covers claim invalidation, epistemic composition, scientific history and rival-model/discriminating-experiment semantics. The repository has Lean reference theory and executable Python receiving paths, with explicit non-claims and authority boundaries.
+
+| OMNIS component | PCS overlap | Required OMNIS response |
+|---|---|---|
+| Epistemic/assurance kernel | Direct, high | Do not duplicate; investigate reuse/interoperability |
+| Provenance and scientific history | High | Map to PROV/RO-Crate/PCS; identify only demonstrated semantic loss |
+| Claim composition/invalidation | Direct | Treat PCS as baseline and compare adversarially |
+| Falsifiers/defeasible evidence | Direct | No novelty claim for these primitives |
+| Causal assurance status | High, but PCS explicitly does not prove causal identification | Investigate scientific causal model construction, not another causal badge |
+| Model discovery/system identification | Not established as PCS core production capability in reviewed docs | Audit Science-Gym, BMD, Causal-Nest and specialist tools |
+| General executable scientific reconstruction | Unresolved | Define measurable tasks and compare composed systems |
+
+PCS source audit is E2: architecture/docs and selected Python files inspected at pinned commit bc78660b5fac857fce3873eb6cda0445d1903da1. No independent local build/test or full code audit has been run.
+
+## IETF Scientific Data Record draft
+
+An individual unreviewed Informational Internet-Draft (2026-11-16) already proposes claim/source digest/evidence tier/falsifier/typed checks/PROV provenance/append-only history. It is a work-in-progress proposal, not an RFC. Its scope explicitly excludes truth certification and statistical/experimental methods. It further reduces novelty of a generic claim-record format.

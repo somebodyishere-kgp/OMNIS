@@ -16,3 +16,15 @@ These hypotheses are not claims of novelty or expected results. They are designe
 ## Revised hypothesis notes (2026-12-07)
 
 The initial H-003 wording is intentionally not a novelty claim: active/optimal experiment design and closed-loop equation discovery already exist, including Science-Gym. The relevant future experiment must compare a semantics-preserving integrated substrate against a carefully assembled specialist pipeline, and measure whether the shared representation improves scientific reliability, traceability, calibration, or experiment efficiency. If not, H-006 should be rejected and OMNIS should narrow its scope.
+
+
+## Critical revision after PCS audit (2026-12-07)
+
+The broad H-001 formulation is heavily overlapped by PCS ESCA/EOL and is not a defensible standalone novelty proposition. Keep it OPEN only as an interoperability hypothesis, not a new epistemic kernel proposal. H-004's generic anti-confusion between association and causation is established causal-inference practice and is not novel by itself. H-005's generic provenance/history/replay scope overlaps PCS and event-sourcing prior art. H-003's generic experiment selection overlaps Science-Gym and Bayesian Model Discovery.
+
+| ID | Revised hypothesis | Status | Required test / falsifier |
+|---|---|---|---|
+| H-007 | A scientific model-construction/reconstruction substrate can connect heterogeneous observations, candidate dynamical/causal models, executable simulations, interventions and empirical validation while interoperating with existing assurance systems (including PCS) without duplicating their epistemic kernel. | OPEN | Falsified if a composition of existing discovery, simulation, causal and assurance tools achieves equivalent model recovery, semantic preservation, reproducibility and experiment efficiency with lower complexity/cost. |
+| H-008 | A cross-tool scientific model representation can preserve model semantics, identifiability assumptions, uncertainty type and experimental context across at least two heterogeneous discovery/simulation workflows. | OPEN | Falsified if existing model formats/adapters preserve these semantics equally well, or if the common representation requires lossy domain-specific rewrites. |
+
+No positive novelty conclusion follows from these revisions. OMNIS may ultimately become an interoperability/benchmark research programme, or the evidence may justify stopping it rather than building a redundant platform.
