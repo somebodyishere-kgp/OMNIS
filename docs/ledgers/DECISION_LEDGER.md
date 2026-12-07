@@ -1,0 +1,10 @@
+# Decision Ledger
+
+| ID | Date | Decision | Rationale | Status |
+|---|---|---|---|---|
+| D-001 | 2026-12-07 | OMNIS is an independent open-source research programme in somebodyishere-kgp/OMNIS. | Separate identity, repository, hypotheses, benchmarks, and research records from UNSEEK AGI. | Active |
+| D-002 | 2026-12-07 | Adopt a hybrid strategy: develop a universal foundation and validate it through scientific discovery first. | Scientific tasks provide measurable ground truth and reproducible experiments while exercising the shared substrate. | Active |
+| D-003 | 2026-12-07 | Maximum long-horizon ambition with staged milestones. | Avoid constraining the research vision while requiring measurable intermediate evidence. | Active |
+| D-004 | 2026-12-07 | Do not begin substantial implementation before prior-art review, formal problem definition, and benchmark protocol. | Prevent premature architecture lock-in and novelty-by-combination. | Active |
+| D-005 | 2026-12-07 | Treat the six conceptual capabilities as research tracks, not predetermined software modules. | Architecture must emerge from formal requirements and evidence. | Active |
+| D-006 | 2026-12-07 | No novelty claim is currently established. | Preliminary literature scan shows substantial overlap with existing fields and platforms. | Active |

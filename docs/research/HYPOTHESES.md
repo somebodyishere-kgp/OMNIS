@@ -1,0 +1,14 @@
+# Hypothesis Register
+
+| ID | Hypothesis | Status | Required test / falsifier |
+|---|---|---|---|
+| H-001 | A typed, provenance-preserving representation of observations, assumptions, models, interventions, predictions, and verification records can support at least two scientific discovery workflows without changing its core semantics. | OPEN | Falsified if the shared representation requires domain-specific semantic rewrites or loses essential information compared with specialist representations. |
+| H-002 | Propagating provenance and uncertainty through transformations and model outputs can improve error localization and claim calibration versus workflows that track provenance/uncertainty externally or incompletely. | OPEN | Falsified if no measurable improvement on preregistered attribution, calibration, or error-localization metrics. |
+| H-003 | Selecting experiments to discriminate between competing candidate models can reduce the number/cost of experiments needed to identify the correct model compared with random, standard design, and specialist active-learning baselines. | OPEN | Falsified if OMNIS does not outperform strong baselines under controlled budgets, or gains vanish under noise/misspecification. |
+| H-004 | Explicit causal/intervention semantics can prevent invalid counterfactual conclusions that arise when observational associations are treated as causal. | OPEN | Falsified if the semantics do not detect benchmarked invalid inferences or impose unacceptable loss of valid inferences. |
+| H-005 | A common event/state-history representation can enable reproducible reconstruction and branching of supported computational experiments across more than one execution environment. | OPEN | Falsified if portability requires incompatible ad hoc semantics or replay is not deterministic within stated bounds. |
+| H-006 | The integrated substrate can provide measurable benefits beyond the sum of specialist tools, rather than merely orchestrating them. | OPEN | Falsified if ablations show no interaction benefit and specialist pipelines perform equally well at lower complexity/cost. |
+
+## Important distinction
+
+These hypotheses are not claims of novelty or expected results. They are designed to be falsifiable. They should be revised only through recorded decisions supported by evidence.
