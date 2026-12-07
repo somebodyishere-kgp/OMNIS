@@ -10,3 +10,7 @@
 | D-006 | 2026-12-07 | No novelty claim is currently established. | Preliminary literature scan shows substantial overlap with existing fields and platforms. | Active |
 
 | D-007 | 2026-12-07 | Treat Science-Gym and Causal-Nest as mandatory prior-art comparators; do not claim closed-loop equation discovery or integrated causal pipelines as novel. | Both are directly overlapping prior art identified in the second literature scan. | Active |
+
+| D-008 | 2026-12-07 | Add a feature-level comparator matrix and make Science-Gym, Causal-Nest, and W3C PROV mandatory baseline systems for the novelty review. | These primary sources demonstrate that closed-loop scientific discovery, integrated causal pipelines, and provenance interchange already exist. | Active |
+
+| D-009 | 2026-12-07 | Do not copy competitor implementation code into OMNIS until its license is explicitly verified and compatibility assessed. | Science-Gym declares GPL-3.0-only; Causal-Nest repository root LICENSE was not found in inspected paths. Prefer independent implementations or clean dependencies with compatible licenses. | Active |
