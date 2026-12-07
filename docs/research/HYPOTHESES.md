@@ -12,3 +12,7 @@
 ## Important distinction
 
 These hypotheses are not claims of novelty or expected results. They are designed to be falsifiable. They should be revised only through recorded decisions supported by evidence.
+
+## Revised hypothesis notes (2026-12-07)
+
+The initial H-003 wording is intentionally not a novelty claim: active/optimal experiment design and closed-loop equation discovery already exist, including Science-Gym. The relevant future experiment must compare a semantics-preserving integrated substrate against a carefully assembled specialist pipeline, and measure whether the shared representation improves scientific reliability, traceability, calibration, or experiment efficiency. If not, H-006 should be rejected and OMNIS should narrow its scope.

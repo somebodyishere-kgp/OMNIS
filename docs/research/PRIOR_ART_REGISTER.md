@@ -19,3 +19,14 @@ Status: Preliminary scan; not exhaustive; no novelty conclusion.
 The proposed OMNIS combination overlaps strongly with digital twins, scientific ML, causal modelling, provenance systems, symbolic regression, event-sourced systems, and formal verification. The initial scan does not justify claiming that a unified architecture is new. The strongest potential research gap is not the aggregation of modules, but a precise formal semantics and demonstrated algorithmic benefit arising from shared representations and closed-loop experiment selection across evidence, models, interventions, execution histories, and verification.
 
 This is a working gap statement and must be tested through deeper paper and implementation review.
+
+## Additional high-impact overlap identified in second scan
+
+- **Closed-loop scientific discovery is already benchmarked.** Science-Gym explicitly evaluates data collection, experimental design, and equation discovery together. OMNIS cannot claim that combining experiment selection with symbolic equation discovery is itself new. A potential distinction would need to concern a formally shared evidence/model/intervention/verification substrate, and show benefits beyond this existing benchmark and its methods.
+- **Integrated causal workflows already exist.** Causal-Nest is reported to combine causal discovery, effect estimation, refutation, parallelism, and time-series support. A generic end-to-end causal pipeline is not a defensible novelty claim.
+- **Scientific provenance is mature.** Workflow provenance and lineage have decades of research. The open question is not whether provenance can be recorded, but whether semantics can be propagated and checked across claims, model assumptions, causal interventions, execution branches, and verification outcomes in a way that materially improves scientific inference.
+- **Event sourcing plus tracing is established.** Existing research combines event logs and distributed tracing; event replay is costly and may still omit untracked external events. OMNIS must state exactly what additional execution semantics it can guarantee.
+
+### Revised novelty posture
+
+The most plausible research opportunity is a **cross-domain semantics and verification problem**, not a feature-integration problem: can one formal kernel preserve the meaning and lineage of evidence as it is transformed into models, causal hypotheses, interventions, counterfactual predictions, and experimentally checked claims, while enabling reusable experiment selection across domains? This remains a hypothesis. It must be tested against Science-Gym, Causal-Nest, workflow provenance systems, digital-twin frameworks, and specialist libraries.

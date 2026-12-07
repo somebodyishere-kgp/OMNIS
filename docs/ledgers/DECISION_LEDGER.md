@@ -8,3 +8,5 @@
 | D-004 | 2026-12-07 | Do not begin substantial implementation before prior-art review, formal problem definition, and benchmark protocol. | Prevent premature architecture lock-in and novelty-by-combination. | Active |
 | D-005 | 2026-12-07 | Treat the six conceptual capabilities as research tracks, not predetermined software modules. | Architecture must emerge from formal requirements and evidence. | Active |
 | D-006 | 2026-12-07 | No novelty claim is currently established. | Preliminary literature scan shows substantial overlap with existing fields and platforms. | Active |
+
+| D-007 | 2026-12-07 | Treat Science-Gym and Causal-Nest as mandatory prior-art comparators; do not claim closed-loop equation discovery or integrated causal pipelines as novel. | Both are directly overlapping prior art identified in the second literature scan. | Active |
